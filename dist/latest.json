@@ -1,0 +1,11 @@
+{
+  "version": "0.1.14",
+  "notes": "- Clone big repositories through time-limited proxies, with Git LFS",
+  "pub_date": "2026-12-04T12:45:09.796Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdkt6Qnc2eDFnZGhsbnRFUGNpZnptbm9tK0VSYmNwdmRCQ2czUFNoMEtRREQvS2pFaWk0WG1oei8wWWRwZE9GcEk2eWJjWSt6VUFpL1k5N2pUVTJWT0NnNm1UOWhxVmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg4MjY0CWZpbGU6TW9ieUQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNApSWURCaCtmUjBkWTM2OHpQVFRhTXpkN0VDWHQ5V2JsVDFmdlRVaTJKNmg5THdDNTJWd1huWlpHU3FpRTlFS2l3enhnQ0tMRVlTd0pzeXptS0pCVXRCUT09Cg==",
+      "url": "https://github.com/gyeongjin-kim/MobyD-releases/releases/download/v0.1.14/MobyD.app.tar.gz"
+    }
+  }
+}
